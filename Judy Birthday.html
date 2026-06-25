@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Judy Birthday</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div id="hearts-container" aria-hidden="true"></div>
+
+<audio id="birthdayMusic" loop preload="auto">
+    <source src="music.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- Intro Screen -->
+<section id="intro">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+        <h1 class="main-title">Happy Beautiful Birthday JUDY</h1>
+        <div id="countdown" aria-live="polite">5</div>
+    </div>
+</section>
+
+<!-- Welcome Screen -->
+<section id="welcome" class="hidden">
+    <h2 id="welcomeText"></h2>
+    <button id="openGift" type="button">🎁 اضغطي هنا يا جودي</button>
+</section>
+
+<!-- Main Content -->
+<section id="mainContent" class="hidden">
+    <div class="top-controls" aria-label="Page controls">
+        <button id="arabicBtn" type="button" aria-pressed="true">العربية 🇪🇬</button>
+        <button id="englishBtn" type="button" aria-pressed="false">English 🇬🇧</button>
+        <button id="playMusic" type="button" aria-label="Play music">▶️</button>
+        <button id="pauseMusic" type="button" aria-label="Pause music">⏸️</button>
+    </div>
+
+    <!-- Arabic Message -->
+    <div id="arabicPage" class="message-page active">
+        <h2>💌 رسالة خاصة لجودي</h2>
+        <div class="message-card">
+            <p id="arabicMessage">
+كل عامٍ وأنتِ بخير يا جودي، وكل عامٍ وأنتِ تزدادين جمالًا في أخلاقك، ورقيًا في فكرك، وتألقًا في حضورك، وأسأل الله أن يجعل عامك الجديد بداية لأجمل الفصول في حياتك. 🌷
+
+تبدئين اليوم عامك السابع عشر، لا كرقمٍ جديدٍ يُضاف إلى عمرك فحسب، بل كمرحلةٍ جديدةٍ من النضج والعقل والطموح، وأنتِ تقفين على أعتاب حلمك الكبير الذي طالما سعيتِ إليه، حلم الطب، وجراحة المخ والأعصاب على حدِّ علمي، ذلك الحلم الذي يحتاج إلى قلبٍ قوي وعقلٍ مميز، وأحسب أنكِ تملكين منهما الكثير. ✨
+
+وإن كانت سنواتك الماضية قد حملت اجتهادًا وتعبًا ومحاولاتٍ لا تُحصى، فإني أرجو أن تكون السنوات القادمة مختلفةً تمامًا؛ مليئةً بالفرح والنجاح وتحقيق الأمنيات. 🌸
+
+ونحن نعيش أيام الثانوية العامة وما فيها من ضغطٍ وسهرٍ ومراجعات لا تنتهي، أقول لكِ إن هذا الوقت ليس وقت الكسل ولا التراجع، بل وقت صناعة الذكريات التي سنضحك عليها يومًا ما ونحن نتذكر كيف كانت الكتب أكثر من عدد ساعات النوم! 😆📚
+
+فاستمري كما أنتِ، قويةً وطموحةً ومجتهدة، ولا تسمحي ليومٍ صعب أن يجعلكِ تنسين كم قطعتِ من الطريق، فالأحلام الكبيرة لا يحققها إلا أصحاب العزيمة الكبيرة. 💫
+
+أدعو الله أن يملأ أيامك سعادةً وطمأنينةً، وأن يرزقك النجاح الذي تتمنينه، وأن يكتب لكِ مستقبلًا يليق بقلبك الطيب وجهدك الصادق. 🤍
+
+وختامًا، أتمنى لكِ عيد ميلادٍ سعيدًا، وعامًا استثنائيًا يليق بشخصٍ استثنائي، وكل سنة وأنتِ بخير يا جودي. 🎉🎂✨
+            </p>
+        </div>
+    </div>
+
+    <!-- English Message -->
+    <div id="englishPage" class="message-page">
+        <h2>💌 A Special Message For Judy</h2>
+        <div class="message-card">
+            <p id="englishMessage">
+Happy 17th Birthday, Judy! 🎉✨
+
+Today, you are not just celebrating another birthday; you are opening a brand-new chapter of your life.
+
+As far as I know, your dream has always been to study Medicine and hopefully become a Neurosurgeon one day.
+
+The journey may be difficult, but great dreams are never achieved by ordinary effort, and you have already shown that you are capable of much more than you think.
+
+Since we are going through the stressful days of high school exams, remember that this stage is temporary.
+
+Maybe the books seem endless and sleep has become a rare luxury 😂📚, but one day you will look back with pride.
+
+Thank you for being such a wonderful friend. Your kindness, intelligence, and unique personality make every conversation more enjoyable.
+
+I pray that God blesses you with peace, happiness, excellent health, and success in every step you take.
+
+Happy Birthday once again, Judy. May your seventeenth year be full of achievements, beautiful memories, laughter, and dreams coming true. 🎂🤍✨
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Ending -->
+<section id="ending" class="hidden">
+    <h1>Made Especially For Judy ❤️</h1>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
